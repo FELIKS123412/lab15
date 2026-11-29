@@ -5,14 +5,14 @@
 
 #define STR_LEN 100
 #define LINE_LEN 256
-#define ROAD_LEN 30
+#define NAME_LEN 30
 #define MAX_ROUTES 50
 #define SUFFIX "_addnum"
 
 struct Busroute {
 	int number;
-	char startroad[ROAD_LEN];
-	char stoproad[ROAD_LEN];
+	char startroad[NAME_LEN];
+	char stoproad[NAME_LEN];
 	double length;
 	int stopcount;
 };
@@ -22,8 +22,8 @@ void task2(void);
 void task3(void);
 void create_out_filename(const char* in_name, const char* add, char* out_name);
 double calculate_distance(double length, int stopcount);
-void print_route(struct Busroute r, double distance);
-void process_routes(struct Busroute routes[], int count, double threshold);
+void print_route(struct Busroute r, int number);
+int print_short_route(struct Busroute r, int number, double threshold);
 int load_routes(const char* fname, struct Busroute routes[], int max_size);
 
 int main(void) {
@@ -109,6 +109,7 @@ void create_out_filename(const char* in_name, const char* add, char* out_name) {
 	int len = (int)strlen(in_name);
 	int dot_pos = -1;
 	int i;
+
 	for (i = len - 1; i >= 0; i--) {
 		if (in_name[i] == '\\' || in_name[i] == '/') {
 			break;
@@ -118,6 +119,7 @@ void create_out_filename(const char* in_name, const char* add, char* out_name) {
 			break;
 		}
 	}
+
 	if (dot_pos != -1) {
 		strncpy(out_name, in_name, dot_pos);
 		out_name[dot_pos] = '\0';
@@ -142,7 +144,7 @@ void task2(void) {
 	int i;
 
 	printf("\nВведите имя файла с числами (data.dat): ");
-	scanf("%127s", in_name);
+	scanf("%99s", in_name);
 
 	create_out_filename(in_name, SUFFIX, out_name);
 
@@ -185,10 +187,12 @@ void task3(void) {
 	struct Busroute routes[MAX_ROUTES];
 	double threshold;
 	int count;
+	int found = 0;
+	int i;
 	int c;
 
 	printf("\nВведите имя файла с маршрутами (routes.txt): ");
-	scanf("%127s", fname);
+	scanf("%99s", fname);
 
 	count = load_routes(fname, routes, MAX_ROUTES);
 	if (count < 0) {
@@ -209,7 +213,18 @@ void task3(void) {
 	}
 	printf("\n");
 
-	process_routes(routes, count, threshold);
+	printf("--- Все записи маршрутов ---\n");
+	for (i = 0; i < count; i++) {
+		print_route(routes[i], i + 1);
+	}
+
+	printf("\n--- Маршруты, где среднее расстояние меньше %.2lf км ---\n", threshold);
+	for (i = 0; i < count; i++) {
+		found += print_short_route(routes[i], i + 1, threshold);
+	}
+	if (found == 0) {
+		printf("Маршрутов, удовлетворяющих заданному условию, не найдено.\n");
+	}
 	printf("\n");
 }
 
@@ -217,45 +232,29 @@ double calculate_distance(double length, int stopcount) {
 	if (stopcount <= 1) {
 		return 0.0;
 	}
-
 	return length / (double)(stopcount - 1);
 }
 
-void print_route(struct Busroute r, double distance) {
+void print_route(struct Busroute r, int number) {
+	double dist = calculate_distance(r.length, r.stopcount);
+
+	printf("\nМаршрут %d:\n", number);
 	printf("  Номер маршрута: %d\n", r.number);
 	printf("  Начальная остановка: %s\n", r.startroad);
 	printf("  Конечная остановка: %s\n", r.stoproad);
 	printf("  Длина маршрута: %.2lf км\n", r.length);
 	printf("  Количество остановок: %d\n", r.stopcount);
-	printf("  Среднее расстояние между остановками: %.2lf км\n", distance);
+	printf("  Среднее расстояние между остановками: %.2lf км\n", dist);
 }
 
-void process_routes(struct Busroute routes[], int count, double threshold) {
-	int i;
-	int found = 0;
-	double dist;
+int print_short_route(struct Busroute r, int number, double threshold) {
+	double dist = calculate_distance(r.length, r.stopcount);
 
-	printf("--- Все записи маршрутов ---\n");
-	for (i = 0; i < count; i++) {
-		dist = calculate_distance(routes[i].length, routes[i].stopcount);
-		printf("\nМаршрут %d:\n", i + 1);
-		print_route(routes[i], dist);
+	if (r.stopcount > 1 && dist < threshold) {
+		print_route(r, number);
+		return 1;
 	}
-
-	printf("\n--- Маршруты, где среднее расстояние меньше %.2lf км ---\n", threshold);
-	for (i = 0; i < count; i++) {
-		dist = calculate_distance(routes[i].length, routes[i].stopcount);
-
-		if (dist < threshold && routes[i].stopcount > 1) {
-			printf("\nМаршрут %d:\n", i + 1);
-			print_route(routes[i], dist);
-			found++;
-		}
-	}
-
-	if (found == 0) {
-		printf("Маршрутов, удовлетворяющих заданному условию, не найдено.\n");
-	}
+	return 0;
 }
 
 int load_routes(const char* fname, struct Busroute routes[], int max_size) {
@@ -263,18 +262,21 @@ int load_routes(const char* fname, struct Busroute routes[], int max_size) {
 	char line[LINE_LEN];
 	int k = 0;
 	int i;
+
 	in = fopen(fname, "r");
 	if (in == NULL) {
 		return -1;
 	}
+
 	while (k < max_size && fgets(line, LINE_LEN, in) != NULL) {
 		for (i = 0; line[i] != '\0'; i++) {
 			if (line[i] == ',') {
 				line[i] = '.';
 			}
 		}
+
 		if (sscanf(line,
-			"Номер:%d ; Начало:%29s ; Конец:%29s ; Длина:%lf ; Остановки:%d "  ,
+			"Номер:%d ; Начало:%29s ; Конец:%29s ; Длина:%lf ; Остановки:%d",
 			&routes[k].number,
 			routes[k].startroad,
 			routes[k].stoproad,
@@ -283,6 +285,7 @@ int load_routes(const char* fname, struct Busroute routes[], int max_size) {
 			k++;
 		}
 	}
+
 	fclose(in);
 	return k;
 }
