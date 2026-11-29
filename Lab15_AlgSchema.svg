@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1060" viewBox="0 0 1480 1060">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#000000"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="1480" height="1060" fill="#ffffff"/>
+<rect x="350" y="30" width="100" height="46" rx="23.0" ry="23.0" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<text x="400.0" y="58.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">Начало</text>
+<rect x="275" y="102" width="250" height="48" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<text x="400.0" y="122.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">item = -1</text>
+<text x="400.0" y="140.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">setlocale(LC_CTYPE, &quot;RUS&quot;)</text>
+<polygon points="290,195 530,195 510,313 270,313" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<text x="400.0" y="223.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">Вывести меню:</text>
+<text x="400.0" y="241.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">1 - Среднее целых</text>
+<text x="400.0" y="259.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">2 - Вариант 7 (+ номер)</text>
+<text x="400.0" y="277.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">3 - Маршруты Busroute</text>
+<text x="400.0" y="295.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">0 - Выход</text>
+<polygon points="315,342 505,342 485,390 295,390" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<text x="400.0" y="371.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">Ввести пункт item</text>
+<polygon points="400.0,420 500,460.0 400.0,500 300,460.0" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<text x="400.0" y="465.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">item == 0?</text>
+<polygon points="605,425 825,425 805,495 585,495" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<text x="705.0" y="456.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">Вывести «Работа</text>
+<text x="705.0" y="474.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">программы завершена.»</text>
+<rect x="895" y="437" width="100" height="46" rx="23.0" ry="23.0" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<text x="945.0" y="465.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">Конец</text>
+<polygon points="400.0,540 500,580.0 400.0,620 300,580.0" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<text x="400.0" y="585.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">item == 1?</text>
+<polygon points="605,550 795,550 775,610 585,610" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<text x="690.0" y="576.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">Ввести имя файла</text>
+<text x="690.0" y="594.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">(numbers.txt)</text>
+<rect x="850" y="540" width="240" height="80" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<text x="970.0" y="576.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">task1(): while (!feof(in))</text>
+<text x="970.0" y="594.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">fscanf %d, sum += x, n++</text>
+<polygon points="1165,545 1380,545 1360,615 1145,615" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<text x="1262.5" y="576.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">Вывести n, sum</text>
+<text x="1262.5" y="594.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">и (double)sum / n</text>
+<polygon points="400.0,670 500,710.0 400.0,750 300,710.0" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<text x="400.0" y="715.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">item == 2?</text>
+<polygon points="605,680 795,680 775,740 585,740" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<text x="690.0" y="706.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">Ввести имя файла</text>
+<text x="690.0" y="724.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">(data.dat)</text>
+<rect x="850" y="665" width="240" height="90" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<text x="970.0" y="697.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">task2(): имя _addnum,</text>
+<text x="970.0" y="715.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">fgets, &#x27;,&#x27; -&gt; &#x27;.&#x27;, pos++,</text>
+<text x="970.0" y="733.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">запись x + pos в out</text>
+<polygon points="1165,675 1380,675 1360,745 1145,745" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<text x="1262.5" y="706.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">Вывести pos и имя</text>
+<text x="1262.5" y="724.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">выходного файла</text>
+<polygon points="400.0,800 500,840.0 400.0,880 300,840.0" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<text x="400.0" y="845.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">item == 3?</text>
+<polygon points="605,810 795,810 775,870 585,870" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<text x="690.0" y="836.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">Ввести имя файла</text>
+<text x="690.0" y="854.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">и порог threshold</text>
+<rect x="850" y="795" width="240" height="90" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<text x="970.0" y="827.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">task3() + load_routes():</text>
+<text x="970.0" y="845.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">чтение структур Busroute,</text>
+<text x="970.0" y="863.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">calculate_distance()</text>
+<polygon points="1165,800 1380,800 1360,880 1145,880" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<text x="1262.5" y="827.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">Вывести все (print_route)</text>
+<text x="1262.5" y="845.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">и &lt; threshold</text>
+<text x="1262.5" y="863.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">(print_short_route)</text>
+<polygon points="295,920 525,920 505,988 275,988" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<text x="400.0" y="950.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">Вывести «Ошибка:</text>
+<text x="400.0" y="968.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#000000">выберите пункт 0-3»</text>
+<polyline points="400,76 400,102" fill="none" stroke="#000000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polyline points="400,150 400,195" fill="none" stroke="#000000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polyline points="400,313 400,342" fill="none" stroke="#000000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polyline points="400,390 400,420" fill="none" stroke="#000000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polyline points="500,460 595,460" fill="none" stroke="#000000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="526" y="437" width="28" height="17" fill="#ffffff"/>
+<text x="540" y="450" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#000000">Да</text>
+<polyline points="815,460 895,460" fill="none" stroke="#000000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polyline points="400,500 400,540" fill="none" stroke="#000000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="404" y="510" width="28" height="17" fill="#ffffff"/>
+<text x="418" y="523" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#000000">Нет</text>
+<polyline points="500,580 595,580" fill="none" stroke="#000000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="526" y="557" width="28" height="17" fill="#ffffff"/>
+<text x="540" y="570" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#000000">Да</text>
+<polyline points="785,580 850,580" fill="none" stroke="#000000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polyline points="1090,580 1155,580" fill="none" stroke="#000000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polyline points="400,620 400,670" fill="none" stroke="#000000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="404" y="635" width="28" height="17" fill="#ffffff"/>
+<text x="418" y="648" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#000000">Нет</text>
+<polyline points="500,710 595,710" fill="none" stroke="#000000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="526" y="687" width="28" height="17" fill="#ffffff"/>
+<text x="540" y="700" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#000000">Да</text>
+<polyline points="785,710 850,710" fill="none" stroke="#000000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polyline points="1090,710 1155,710" fill="none" stroke="#000000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polyline points="400,750 400,800" fill="none" stroke="#000000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="404" y="765" width="28" height="17" fill="#ffffff"/>
+<text x="418" y="778" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#000000">Нет</text>
+<polyline points="500,840 595,840" fill="none" stroke="#000000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="526" y="817" width="28" height="17" fill="#ffffff"/>
+<text x="540" y="830" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#000000">Да</text>
+<polyline points="785,840 850,840" fill="none" stroke="#000000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polyline points="1090,840 1155,840" fill="none" stroke="#000000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polyline points="400,880 400,920" fill="none" stroke="#000000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="404" y="890" width="28" height="17" fill="#ffffff"/>
+<text x="418" y="903" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#000000">Нет</text>
+<polyline points="1262,615 1262,643 1430,643" fill="none" stroke="#000000" stroke-width="1.6"/>
+<polyline points="1262,745 1262,773 1430,773" fill="none" stroke="#000000" stroke-width="1.6"/>
+<polyline points="1262,880 1262,910 1430,910" fill="none" stroke="#000000" stroke-width="1.6"/>
+<polyline points="1430,643 1430,1025 400,1025" fill="none" stroke="#000000" stroke-width="1.6"/>
+<polyline points="400,988 400,1025 120,1025 120,172 400,172" fill="none" stroke="#000000" stroke-width="1.6" marker-end="url(#arrow)"/>
+</svg>
